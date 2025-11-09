@@ -1,0 +1,56 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.temp/
+.tmp/
+.cache/
+.eslintcache
+
+# Vite / Webpack / Rollup / Parcel cache
+*.tsbuildinfo
+.cache-loader/
+.rpt2_cache/
+rollup.cache
+.parcel-cache/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.*.local
+.env.local
+
+# Test
+jest-html-reporters-*.html
+jest-coverage/
+coverage-final.json
+
+# Misc
+*.tgz
+*.orig
+*.patch
